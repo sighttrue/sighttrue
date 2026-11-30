@@ -371,3 +371,6 @@
 {"date":"2026-11-29","collector":"fork-outlier","metric":"ratio to category median","threshold":8,"measured":12,"crossed":12,"max":543,"p50":27,"p90":40,"p99":543,"unbounded":0}
 {"date":"2026-11-29","collector":"demand","metric":"engagement across repositories","threshold":60,"measured":7,"crossed":7,"max":3246,"p50":661,"p90":3246,"p99":3246,"unbounded":0}
 {"date":"2026-11-29","collector":"lineage","metric":"new descendants this week","threshold":2,"measured":12,"crossed":7,"max":19,"p50":2,"p90":18,"p99":19,"unbounded":0}
+{"date":"2026-11-30","collector":"fork-spike","metric":"multiplier against own baseline","threshold":3,"measured":10,"crossed":3,"max":12.98,"p50":1.03,"p90":7.8,"p99":12.98,"unbounded":0}
+{"date":"2026-11-30","collector":"fork-outlier","metric":"ratio to category median","threshold":8,"measured":10,"crossed":10,"max":171,"p50":28,"p90":62,"p99":171,"unbounded":0}
+{"date":"2026-11-30","collector":"demand","metric":"engagement across repositories","threshold":60,"measured":7,"crossed":7,"max":3250,"p50":661,"p90":3250,"p99":3250,"unbounded":0}
