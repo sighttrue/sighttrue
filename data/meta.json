@@ -1,20 +1,18 @@
 {
-  "lastRunAt": "2026-12-06T10:31:26.245Z",
+  "lastRunAt": "2026-12-06T11:47:02.321Z",
   "lastSuccessfulRunAt": "2026-12-06T01:40:26.489Z",
-  "job": "daily",
+  "job": "weekly",
   "partial": true,
   "requestsConsumed": 127,
   "rateLimitRemaining": 4410,
-  "reposChecked": 416,
+  "reposChecked": 12,
   "requestsUnchanged": 294,
-  "eventsDetected": 39,
+  "eventsDetected": 8,
   "collectorsErrored": [
-    "incidents datadog: api unavailable",
-    "typosquat @babelcore: 405 reading @babelcore",
-    "typosquat b@abel/core: 405 reading b@abel/core",
-    "typosquat babel/core: 405 reading babel/core",
-    "images openjdk:25: no longer published",
-    "images openjdk:25-slim: no longer published"
+    "trending TypeScript: 410 Gone",
+    "trending Python: 410 Gone",
+    "trending Rust: 410 Gone",
+    "trending Go: 410 Gone"
   ],
   "summariesGenerated": 125,
   "insufficientRate": 0,
