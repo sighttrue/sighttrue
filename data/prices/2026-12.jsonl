@@ -99,3 +99,11 @@
 {"id":"deepseek/deepseek-v3.2","at":"2026-12-05T10:52:30.548Z","prompt":0.259,"completion":0.8,"context":163840}
 {"id":"openai/gpt-oss-120b","at":"2026-12-05T10:52:30.548Z","prompt":0.09,"completion":0.36,"context":131072}
 {"id":"gryphe/mythomax-l2-13b","at":"2026-12-05T10:52:30.548Z","prompt":0.08,"completion":0.11,"context":4096}
+{"id":"moonshotai/kimi-k3.1-pro","at":"2026-12-06T10:31:26.245Z","prompt":0.253,"completion":8.1,"context":1048576}
+{"id":"deepseek/deepseek-v4-flash-0731","at":"2026-12-06T10:31:26.245Z","prompt":0.06,"completion":0.18,"context":1048576}
+{"id":"qwen/qwen3.6-35b-a3b","at":"2026-12-06T10:31:26.245Z","prompt":0.113,"completion":0.85,"context":262144}
+{"id":"deepseek/deepseek-v4-pro","at":"2026-12-06T10:31:26.245Z","prompt":0.89,"completion":1.5069,"context":1048576}
+{"id":"qwen/qwen3.5-9b","at":"2026-12-06T10:31:26.245Z","prompt":0.083,"completion":0.122,"context":262144}
+{"id":"deepseek/deepseek-v3.2","at":"2026-12-06T10:31:26.245Z","prompt":0.28,"completion":0.42,"context":163840}
+{"id":"openai/gpt-oss-20b","at":"2026-12-06T10:31:26.245Z","prompt":0.03,"completion":0.13,"context":131072}
+{"id":"deepseek/deepseek-chat","at":"2026-12-06T10:31:26.245Z","prompt":0.32,"completion":0.89,"context":163840}
