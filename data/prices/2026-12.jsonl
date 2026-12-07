@@ -107,3 +107,13 @@
 {"id":"deepseek/deepseek-v3.2","at":"2026-12-06T10:31:26.245Z","prompt":0.28,"completion":0.42,"context":163840}
 {"id":"openai/gpt-oss-20b","at":"2026-12-06T10:31:26.245Z","prompt":0.03,"completion":0.13,"context":131072}
 {"id":"deepseek/deepseek-chat","at":"2026-12-06T10:31:26.245Z","prompt":0.32,"completion":0.89,"context":163840}
+{"id":"inclusionai/lingsante-3.1-air-vl","at":"2026-12-07T11:44:13.477Z","prompt":0.12,"completion":0.36,"context":131072}
+{"id":"xiaomi/mimo-v2.6-flash-mopd","at":"2026-12-07T11:44:13.477Z","prompt":0.5,"completion":1,"context":1048576}
+{"id":"baidu/ernie-5.5-flash-preview","at":"2026-12-07T11:44:13.477Z","prompt":0.28,"completion":1.13,"context":1024000}
+{"id":"~deepseek/deepseek-pro-latest","at":"2026-12-07T11:44:13.477Z","prompt":0.3,"completion":4.4,"context":1048576}
+{"id":"z-ai/glm-5.3-flash","at":"2026-12-07T11:44:13.477Z","prompt":0.0356,"completion":0.0815,"context":1048576}
+{"id":"deepseek/deepseek-v4-pro-0813","at":"2026-12-07T11:44:13.477Z","prompt":0.3,"completion":4.4,"context":1048576}
+{"id":"qwen/qwen3.6-35b-a3b","at":"2026-12-07T11:44:13.477Z","prompt":0.12,"completion":0.9,"context":262144}
+{"id":"google/gemma-4-26b-a4b-it","at":"2026-12-07T11:44:13.477Z","prompt":0.09,"completion":0.3,"context":262144}
+{"id":"qwen/qwen3.5-9b","at":"2026-12-07T11:44:13.477Z","prompt":0.085,"completion":0.125,"context":262144}
+{"id":"google/gemma-3-27b-it","at":"2026-12-07T11:44:13.477Z","prompt":0.08,"completion":0.16,"context":131072}
