@@ -405,3 +405,6 @@
 {"date":"2026-12-11","collector":"fork-spike","metric":"multiplier against own baseline","threshold":3,"measured":14,"crossed":3,"max":8.22,"p50":0.97,"p90":7.38,"p99":8.22,"unbounded":0}
 {"date":"2026-12-11","collector":"fork-outlier","metric":"ratio to category median","threshold":8,"measured":14,"crossed":14,"max":160,"p50":36.5,"p90":91,"p99":160,"unbounded":0}
 {"date":"2026-12-11","collector":"demand","metric":"engagement across repositories","threshold":60,"measured":6,"crossed":6,"max":3265,"p50":666,"p90":3265,"p99":3265,"unbounded":0}
+{"date":"2026-12-12","collector":"fork-spike","metric":"multiplier against own baseline","threshold":3,"measured":9,"crossed":1,"max":5.49,"p50":1.16,"p90":5.49,"p99":5.49,"unbounded":0}
+{"date":"2026-12-12","collector":"fork-outlier","metric":"ratio to category median","threshold":8,"measured":9,"crossed":9,"max":368,"p50":41,"p90":368,"p99":368,"unbounded":0}
+{"date":"2026-12-12","collector":"demand","metric":"engagement across repositories","threshold":60,"measured":7,"crossed":7,"max":3265,"p50":666,"p90":3265,"p99":3265,"unbounded":0}
