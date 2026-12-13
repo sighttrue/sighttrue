@@ -411,3 +411,4 @@
 {"date":"2026-12-13","collector":"fork-spike","metric":"multiplier against own baseline","threshold":3,"measured":9,"crossed":3,"max":76.26,"p50":0.96,"p90":76.26,"p99":76.26,"unbounded":0}
 {"date":"2026-12-13","collector":"fork-outlier","metric":"ratio to category median","threshold":8,"measured":9,"crossed":9,"max":229,"p50":20.33,"p90":229,"p99":229,"unbounded":0}
 {"date":"2026-12-13","collector":"demand","metric":"engagement across repositories","threshold":60,"measured":7,"crossed":7,"max":3265,"p50":666,"p90":3265,"p99":3265,"unbounded":0}
+{"date":"2026-12-13","collector":"lineage","metric":"new descendants this week","threshold":2,"measured":12,"crossed":8,"max":21,"p50":8,"p90":18,"p99":21,"unbounded":0}
