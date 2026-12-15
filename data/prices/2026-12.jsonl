@@ -238,3 +238,17 @@
 {"id":"z-ai/glm-5.1","at":"2026-12-14T17:39:03.830Z","prompt":1.4,"completion":4.4,"context":204800}
 {"id":"google/gemma-4-26b-a4b-it","at":"2026-12-14T17:39:03.830Z","prompt":0.09,"completion":0.27,"context":262144}
 {"id":"qwen/qwen3.5-9b","at":"2026-12-14T17:39:03.830Z","prompt":0.079,"completion":0.116,"context":262144}
+{"id":"juice/juice-1","at":"2026-12-15T21:49:06.292Z","prompt":4,"completion":22,"context":32000}
+{"id":"qwen/qwen3.8-flash-next","at":"2026-12-15T21:49:06.292Z","prompt":0.15,"completion":0.5,"context":262144}
+{"id":"scaledown/toolcall-fast:free","at":"2026-12-15T21:49:06.292Z","prompt":0,"completion":0,"context":100000}
+{"id":"deepseek/deepseek-v4.1-flash-1214:batch","at":"2026-12-15T21:49:06.292Z","prompt":0.05,"completion":0.2,"context":1048576}
+{"id":"deepseek/deepseek-v4.1-flash-1017","at":"2026-12-15T21:49:06.292Z","prompt":0.036,"completion":0.5,"context":1048576}
+{"id":"reflection/beam-1.0-501b-a23b","at":"2026-12-15T21:49:06.292Z","prompt":0.3,"completion":1,"context":1048576}
+{"id":"inclusionai/ling-3.1-flash","at":"2026-12-15T21:49:06.292Z","prompt":0.075,"completion":0.225,"context":1048576}
+{"id":"nvidia/nemotron-3-ultra-550b-a55b","at":"2026-12-15T21:49:06.292Z","prompt":0.5,"completion":2.2,"context":262144}
+{"id":"qwen/qwen3.6-35b-a3b","at":"2026-12-15T21:49:06.292Z","prompt":0.117,"completion":0.878,"context":262144}
+{"id":"deepseek/deepseek-v4-pro","at":"2026-12-15T21:49:06.292Z","prompt":0.6829,"completion":1.5592,"context":1048576}
+{"id":"z-ai/glm-5.1","at":"2026-12-15T21:49:06.292Z","prompt":0.9394,"completion":2.9524,"context":204800}
+{"id":"google/gemma-4-26b-a4b-it","at":"2026-12-15T21:49:06.292Z","prompt":0.0765,"completion":0.2295,"context":262144}
+{"id":"qwen/qwen3.5-9b","at":"2026-12-15T21:49:06.292Z","prompt":0.074,"completion":0.108,"context":262144}
+{"id":"z-ai/glm-4.7","at":"2026-12-15T21:49:06.292Z","prompt":0.4,"completion":1.75,"context":202752}
