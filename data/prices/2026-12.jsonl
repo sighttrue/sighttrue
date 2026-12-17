@@ -267,3 +267,17 @@
 {"id":"qwen/qwen3.5-9b","at":"2026-12-16T13:33:18.073Z","prompt":0.085,"completion":0.125,"context":262144}
 {"id":"qwen/qwen3.5-35b-a3b","at":"2026-12-16T13:33:18.073Z","prompt":0.065,"completion":0.75,"context":262144}
 {"id":"deepseek/deepseek-chat","at":"2026-12-16T13:33:18.073Z","prompt":0.2574,"completion":1.0287,"context":163840}
+{"id":"juice/juice-1","at":"2026-12-17T08:34:36.527Z","prompt":3.2,"completion":17.6,"context":32000}
+{"id":"deepseek/deepseek-v4.1-flash-1214","at":"2026-12-17T08:34:36.527Z","prompt":0.034,"completion":0.46,"context":1048576}
+{"id":"deepseek/deepseek-v4.1-flash-1214:batch","at":"2026-12-17T08:34:36.527Z","prompt":0.05,"completion":0.15,"context":1048576}
+{"id":"qwen/qwen4-35b-a3b","at":"2026-12-17T08:34:36.527Z","prompt":0.02,"completion":0.15,"context":1048576}
+{"id":"~moonshotai/kimi-pro-latest","at":"2026-12-17T08:34:36.527Z","prompt":0.207,"completion":8.1,"context":1048576}
+{"id":"moonshotai/kimi-k3.1-pro","at":"2026-12-17T08:34:36.527Z","prompt":0.207,"completion":8.1,"context":1048576}
+{"id":"reflection/beam-1.0-501b-a23b","at":"2026-12-17T08:34:36.527Z","prompt":0.125,"completion":0.4,"context":1048576}
+{"id":"~deepseek/deepseek-pro-latest","at":"2026-12-17T08:34:36.527Z","prompt":1.32,"completion":3.96,"context":1048576}
+{"id":"~deepseek/deepseek-flash-latest","at":"2026-12-17T08:34:36.527Z","prompt":0.034,"completion":0.46,"context":1048576}
+{"id":"deepseek/deepseek-v4-pro-0813","at":"2026-12-17T08:34:36.527Z","prompt":1.32,"completion":3.96,"context":1048576}
+{"id":"nvidia/nemotron-3-ultra-550b-a55b","at":"2026-12-17T08:34:36.527Z","prompt":0.3,"completion":1.2,"context":262144}
+{"id":"qwen/qwen3.5-397b-a17b","at":"2026-12-17T08:34:36.527Z","prompt":0.45,"completion":3,"context":262144}
+{"id":"qwen/qwen3-vl-235b-a22b-instruct","at":"2026-12-17T08:34:36.527Z","prompt":0.21,"completion":1.9,"context":262144}
+{"id":"qwen/qwen3-next-80b-a3b-instruct","at":"2026-12-17T08:34:36.527Z","prompt":0.1,"completion":1.1,"context":262144}
