@@ -342,3 +342,11 @@
 {"id":"z-ai/glm-4.7","at":"2026-12-19T08:02:56.719Z","prompt":0.4,"completion":1.75,"context":202752}
 {"id":"openai/gpt-oss-120b","at":"2026-12-19T08:02:56.719Z","prompt":0.037,"completion":0.17,"context":131072}
 {"id":"deepseek/deepseek-chat","at":"2026-12-19T08:02:56.719Z","prompt":0.2574,"completion":1.0287,"context":163840}
+{"id":"deepseek/deepseek-v4.1-flash-1214","at":"2026-12-20T08:20:27.280Z","prompt":0.034,"completion":0.6,"context":1048576}
+{"id":"deepseek/deepseek-v4.1-flash-1214:batch","at":"2026-12-20T08:20:27.280Z","prompt":0.05,"completion":0.15,"context":1048576}
+{"id":"deepseek/deepseek-v4.1-flash-1017","at":"2026-12-20T08:20:27.280Z","prompt":0.098,"completion":0.294,"context":1048576}
+{"id":"~deepseek/deepseek-flash-latest","at":"2026-12-20T08:20:27.280Z","prompt":0.034,"completion":0.6,"context":1048576}
+{"id":"qwen/qwen3.6-35b-a3b","at":"2026-12-20T08:20:27.280Z","prompt":0.117,"completion":0.878,"context":262144}
+{"id":"qwen/qwen3.5-9b","at":"2026-12-20T08:20:27.280Z","prompt":0.043,"completion":0.063,"context":262144}
+{"id":"moonshotai/kimi-k2.5","at":"2026-12-20T08:20:27.280Z","prompt":0.6,"completion":3,"context":262144}
+{"id":"google/gemma-3-27b-it","at":"2026-12-20T08:20:27.280Z","prompt":0.08,"completion":0.45,"context":131072}
