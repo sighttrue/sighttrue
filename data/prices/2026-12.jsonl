@@ -417,3 +417,11 @@
 {"id":"qwen/qwen3.5-35b-a3b","at":"2026-12-24T08:58:27.873Z","prompt":0.14,"completion":1,"context":262144}
 {"id":"google/gemma-3-4b-it","at":"2026-12-24T08:58:27.873Z","prompt":0.05,"completion":0.1,"context":131072}
 {"id":"meta-llama/llama-3.1-8b-instruct","at":"2026-12-24T08:58:27.873Z","prompt":0.02,"completion":0.04,"context":131072}
+{"id":"deepseek/deepseek-v4.1-flash-1214","at":"2026-12-25T09:10:10.853Z","prompt":0.013,"completion":0.21,"context":1048576}
+{"id":"deepseek/deepseek-v4.1-flash-1214:batch","at":"2026-12-25T09:10:10.853Z","prompt":0.027,"completion":0.159,"context":1048576}
+{"id":"~deepseek/deepseek-flash-latest","at":"2026-12-25T09:10:10.853Z","prompt":0.013,"completion":0.21,"context":1048576}
+{"id":"z-ai/glm-5.3","at":"2026-12-25T09:10:10.853Z","prompt":0.45,"completion":2,"context":1048576}
+{"id":"moonshotai/kimi-k3:tee","at":"2026-12-25T09:10:10.853Z","prompt":2.3,"completion":12,"context":1048576}
+{"id":"~moonshotai/kimi-latest:tee","at":"2026-12-25T09:10:10.853Z","prompt":2.3,"completion":12,"context":1048576}
+{"id":"deepseek/deepseek-v4-pro","at":"2026-12-25T09:10:10.853Z","prompt":0.89,"completion":1.5069,"context":1048576}
+{"id":"google/gemma-4-31b-it","at":"2026-12-25T09:10:10.853Z","prompt":0.069,"completion":0.115,"context":262144}
