@@ -425,3 +425,13 @@
 {"id":"~moonshotai/kimi-latest:tee","at":"2026-12-25T09:10:10.853Z","prompt":2.3,"completion":12,"context":1048576}
 {"id":"deepseek/deepseek-v4-pro","at":"2026-12-25T09:10:10.853Z","prompt":0.89,"completion":1.5069,"context":1048576}
 {"id":"google/gemma-4-31b-it","at":"2026-12-25T09:10:10.853Z","prompt":0.069,"completion":0.115,"context":262144}
+{"id":"moonshotai/kimi-k3.2-flash","at":"2026-12-26T08:46:33.645Z","prompt":0.3,"completion":1.2,"context":1048576}
+{"id":"tencent/hy4.1-flash:tee","at":"2026-12-26T08:46:33.645Z","prompt":0.15,"completion":0.6,"context":1048576}
+{"id":"deepseek/deepseek-v4.1-flash-1214","at":"2026-12-26T08:46:33.645Z","prompt":0.02,"completion":0.1,"context":1048576}
+{"id":"deepseek/deepseek-v4.1-flash-1214:batch","at":"2026-12-26T08:46:33.645Z","prompt":0.026,"completion":0.151,"context":1048576}
+{"id":"deepseek/deepseek-v4.1-flash-1017","at":"2026-12-26T08:46:33.645Z","prompt":0.045,"completion":0.25,"context":1048576}
+{"id":"~deepseek/deepseek-flash-latest","at":"2026-12-26T08:46:33.645Z","prompt":0.02,"completion":0.1,"context":1048576}
+{"id":"deepseek/deepseek-v4.1-flash","at":"2026-12-26T08:46:33.645Z","prompt":0.05,"completion":0.24,"context":1048576}
+{"id":"google/gemma-4-26b-a4b-it","at":"2026-12-26T08:46:33.645Z","prompt":0.05625,"completion":0.16875,"context":262144}
+{"id":"google/gemma-4-31b-it","at":"2026-12-26T08:46:33.645Z","prompt":0.069,"completion":0.116,"context":262144}
+{"id":"qwen/qwen3.5-397b-a17b","at":"2026-12-26T08:46:33.645Z","prompt":0.5,"completion":3.6,"context":262144}
