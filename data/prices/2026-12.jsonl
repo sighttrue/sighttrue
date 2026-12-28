@@ -457,3 +457,11 @@
 {"id":"qwen/qwen3-30b-a3b-instruct-2507:tee","at":"2026-12-27T08:58:15.577Z","prompt":0.1,"completion":0.32,"context":262144}
 {"id":"google/gemma-3-27b-it","at":"2026-12-27T08:58:15.577Z","prompt":0.08,"completion":0.45,"context":131072}
 {"id":"mistralai/mistral-nemo:tee","at":"2026-12-27T08:58:15.577Z","prompt":0.03,"completion":0.03,"context":131072}
+{"id":"deepseek/deepseek-v4.1-flash-1214:batch","at":"2026-12-28T09:56:18.035Z","prompt":0.023,"completion":0.135,"context":1048576}
+{"id":"amazon/ergo-1.0:batch","at":"2026-12-28T09:56:18.035Z","prompt":0.5,"completion":1.337,"context":1048576}
+{"id":"inclusionai/ling-3.1-flash","at":"2026-12-28T09:56:18.035Z","prompt":0.4,"completion":1.2,"context":1048576}
+{"id":"qwen/qwen3.8-27b","at":"2026-12-28T09:56:18.035Z","prompt":0.06,"completion":1.96,"context":1024000}
+{"id":"nvidia/nemotron-3.5-lightning","at":"2026-12-28T09:56:18.035Z","prompt":0.05,"completion":0.16,"context":262144}
+{"id":"google/gemma-4-26b-a4b-it","at":"2026-12-28T09:56:18.035Z","prompt":0.075,"completion":0.225,"context":262144}
+{"id":"google/gemma-4-31b-it","at":"2026-12-28T09:56:18.035Z","prompt":0.085,"completion":0.142,"context":262144}
+{"id":"cognitivecomputations/dolphin-mistral-24b-venice-edition","at":"2026-12-28T09:56:18.035Z","prompt":0.2,"completion":0.9,"context":128000}
