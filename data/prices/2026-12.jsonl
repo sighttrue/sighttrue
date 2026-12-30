@@ -474,3 +474,13 @@
 {"id":"qwen/qwen3-coder-30b-a3b-instruct","at":"2026-12-29T09:43:28.640Z","prompt":0.07,"completion":0.28,"context":262144}
 {"id":"qwen/qwen3-235b-a22b-2507","at":"2026-12-29T09:43:28.640Z","prompt":0.09,"completion":0.55,"context":262144}
 {"id":"cognitivecomputations/dolphin-mistral-24b-venice-edition","at":"2026-12-29T09:43:28.640Z","prompt":0.1,"completion":0.45,"context":128000}
+{"id":"deepseek/deepseek-v4.1-flash-1214","at":"2026-12-30T09:30:18.354Z","prompt":0.3,"completion":1.2,"context":1048576}
+{"id":"deepseek/deepseek-v4.1-flash-1214:batch","at":"2026-12-30T09:30:18.354Z","prompt":0.05,"completion":0.15,"context":1048576}
+{"id":"qwen/qwen4-35b-a3b","at":"2026-12-30T09:30:18.354Z","prompt":0.06,"completion":0.36,"context":1048576}
+{"id":"amazon/ergo-1.0:batch","at":"2026-12-30T09:30:18.354Z","prompt":0.496,"completion":1.451,"context":1048576}
+{"id":"tencent/hy4-flash","at":"2026-12-30T09:30:18.354Z","prompt":0.05,"completion":0.2,"context":1048576}
+{"id":"~deepseek/deepseek-flash-latest","at":"2026-12-30T09:30:18.354Z","prompt":0.3,"completion":1.2,"context":1048576}
+{"id":"z-ai/glm-5.3","at":"2026-12-30T09:30:18.354Z","prompt":0.0774,"completion":1.554,"context":1048576}
+{"id":"z-ai/glm-5.2","at":"2026-12-30T09:30:18.354Z","prompt":0.065,"completion":5.2,"context":1048576}
+{"id":"deepseek/deepseek-v4-pro","at":"2026-12-30T09:30:18.354Z","prompt":0.9,"completion":1.7,"context":1048576}
+{"id":"google/gemma-4-31b-it","at":"2026-12-30T09:30:18.354Z","prompt":0.043,"completion":0.072,"context":262144}
