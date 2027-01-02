@@ -15,3 +15,10 @@
 {"id":"google/gemma-4-26b-a4b-it","at":"2027-01-01T09:54:21.209Z","prompt":0.0455,"completion":0.221,"context":262144}
 {"id":"qwen/qwen3.5-27b","at":"2027-01-01T09:54:21.209Z","prompt":0.195,"completion":1.56,"context":262144}
 {"id":"openai/gpt-oss-safeguard-20b","at":"2027-01-01T09:54:21.209Z","prompt":0.07,"completion":0.2,"context":131072}
+{"id":"river/river-1-base","at":"2027-01-02T09:18:04.578Z","prompt":0.5,"completion":2.5,"context":1048576}
+{"id":"mistralai/mistral-5-flash","at":"2027-01-02T09:18:04.578Z","prompt":0.168,"completion":0.48,"context":1048576}
+{"id":"mistralai/mistral-5-nano","at":"2027-01-02T09:18:04.578Z","prompt":0.084,"completion":0.24,"context":1048576}
+{"id":"z-ai/glm-5.1","at":"2027-01-02T09:18:04.578Z","prompt":1.19,"completion":3.74,"context":204800}
+{"id":"google/gemma-4-26b-a4b-it","at":"2027-01-02T09:18:04.578Z","prompt":0.032878,"completion":0.120553,"context":262144}
+{"id":"qwen/qwen3-coder-30b-a3b-instruct","at":"2027-01-02T09:18:04.578Z","prompt":0.15,"completion":0.6,"context":262144}
+{"id":"meta-llama/llama-3.1-8b-instruct","at":"2027-01-02T09:18:04.578Z","prompt":0.05,"completion":0.08,"context":131072}
